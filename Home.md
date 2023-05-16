@@ -6,7 +6,6 @@
 #### More features will be released soon
 
 
-### More details at : [github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFiles]("https://github.com/Mohammad-Abbasi2559/MAP.AspNetCore.StaticFiles")
 ## FileContentType class
 This class work with cntent type
 
