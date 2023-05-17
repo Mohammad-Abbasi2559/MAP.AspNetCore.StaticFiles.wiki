@@ -5,6 +5,8 @@
 * ...
 #### More features will be released soon
 
+### Commonly Used Types:
+* MAP.AspNetCore.StaticFiles
 
 ## FileContentType class
 This class work with cntent type
